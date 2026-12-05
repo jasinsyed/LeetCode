@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0455-assign-cookies](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0658-find-k-closest-elements](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0861-score-after-flipping-matrix](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
 | [1470-shuffle-the-array](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/1470-shuffle-the-array) |
 | [2187-minimum-time-to-complete-trips](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/2187-minimum-time-to-complete-trips) |
 ## Hash Table
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0861-score-after-flipping-matrix](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
 ## Simulation
 |  |
 | ------- |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0231-power-of-two](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0861-score-after-flipping-matrix](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
 ## Recursion
 |  |
 | ------- |
@@ -156,4 +159,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0455-assign-cookies) |
+| [0861-score-after-flipping-matrix](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
 <!---LeetCode Topics End-->
