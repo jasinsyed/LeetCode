@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0658-find-k-closest-elements](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0861-score-after-flipping-matrix](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
+| [0881-boats-to-save-people](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [1470-shuffle-the-array](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/1470-shuffle-the-array) |
 | [2187-minimum-time-to-complete-trips](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/2187-minimum-time-to-complete-trips) |
 ## Hash Table
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0344-reverse-string](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0658-find-k-closest-elements](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
+| [0881-boats-to-save-people](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 ## Binary Search
 |  |
 | ------- |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0414-third-maximum-number](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0658-find-k-closest-elements](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
+| [0881-boats-to-save-people](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 ## Quicksort
 |  |
 | ------- |
@@ -160,4 +163,9 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0455-assign-cookies](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0861-score-after-flipping-matrix](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
+| [0881-boats-to-save-people](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/jasinsyed/https-github.com-jasinsyed-LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
